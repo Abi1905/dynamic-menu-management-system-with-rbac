@@ -1,0 +1,6 @@
+{
+  "name": "Dynamic Menu Management System with RBAC",
+  "description": "Enterprise dynamic role-based access control and navigation management system with Python Flask, SQLite, and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
